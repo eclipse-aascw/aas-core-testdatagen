@@ -2,6 +2,14 @@
 Changelog
 *********
 
+0.0.5rc2 (2026-11-29)
+=====================
+* Update to aas-core-codegen 0.0.27rc7 (#16).
+* Update V3.2 meta-model and generated fixtures (#15).
+* Attribute the AAS specification text (#14).
+* Add REUSE-compliant copyright and license headers (#13).
+* Add support for spec v3.2 part 1 & 2 (#12).
+
 0.0.5rc1 (2026-10-23)
 =====================
 * Generate test data for V3.2 of the meta-model.
